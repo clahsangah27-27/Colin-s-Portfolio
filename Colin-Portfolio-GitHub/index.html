@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101820"><meta name="description" content="Colin’s portfolio of browser games, interactive websites, and aviation-inspired projects."><title>Colin — Between sky and screen</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="edition.css"><script defer src="js/edition.js"></script></head><body id="top" class="edition"><a class="skip" href="#main">Skip to content</a><header class="mast"><div class="wrap navrow"><a href="index.html" class="wordmark" aria-label="Colin home"><span class="logomark" aria-hidden="true"><i></i><i></i><i></i></span><strong>Colin</strong><span class="word-divider">/</span><span class="word-sub">Portfolio</span></a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="about.html" >About</a><a href="projects.html" >Projects</a><a href="contact.html">Contact</a><a href="inquiry.html">Inquiry</a></nav></div></header>
+
+<main id="main">
+  <section class="opening" aria-labelledby="opening-title">
+    <div class="scenery" aria-hidden="true">
+      <img class="scene current" src="assets/piper-ramp.webp" fetchpriority="high" alt="">
+      <img class="scene" src="assets/wing.webp" alt="">
+      <img class="scene" src="assets/blue-hour.webp" alt="">
+    </div>
+    <div class="opening-inner">
+      <div class="opening-copy">
+        <p class="kicker">Colin &nbsp;/&nbsp; Student pilot &amp; developer</p>
+        <h1 id="opening-title">Between sky<br>and screen<span>.</span></h1>
+        <p class="opening-lead">I fly small airplanes in Florida and build games and websites between lessons.</p>
+        <a class="pill light" href="#work">Explore my work</a>
+      </div>
+      <div class="scene-bar">
+        <p id="frame-caption" aria-live="polite"><b>Flight Frames</b> <span>A Piper on the morning ramp</span></p>
+        <div class="frame-choices" role="group" aria-label="Opening photograph">
+          <button type="button" aria-pressed="true" data-caption="A Piper on the morning ramp">Ramp</button>
+          <button type="button" aria-pressed="false" data-caption="A wing above the cloud tops">Cruise</button>
+          <button type="button" aria-pressed="false" data-caption="Back at the hangar after sunset">Blue hour</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="work-gallery" id="work" aria-labelledby="work-title">
+    <div class="section-head margin">
+      <div><p class="kicker">Technology &amp; Business</p><h2 id="work-title">Selected work<span>.</span></h2></div>
+      <p>Six projects you can try. Take a shift on radar, follow a flight in photographs, or find a direction for your first résumé.</p>
+    </div>
+    <div class="gallery-tools margin">
+      <div class="gallery-filters" role="group" aria-label="Filter the project gallery">
+        <button type="button" aria-pressed="true" data-kind="All">All work</button>
+        <button type="button" aria-pressed="false" data-kind="Games">Games</button>
+        <button type="button" aria-pressed="false" data-kind="Websites">Websites</button>
+      </div>
+      <div class="rail-controls" role="group" aria-label="Browse projects">
+        <button class="round prev" aria-label="Previous project" type="button" disabled></button>
+        <button class="round next" aria-label="Next project" type="button"></button>
+      </div>
+    </div>
+    <div class="reel" tabindex="0" aria-label="Project gallery" role="region">
+      <a class="tile atc" data-group="Games" href="project.html?id=atc">
+        <img src="assets/radar.webp" loading="lazy" alt="">
+        <div class="tile-copy"><p class="kicker">Radar simulation</p><h3>ATC: Rush Hour</h3><p>Work the arrivals and departures in a fictional Florida sector.</p></div>
+        <span class="tile-action">Play game</span>
+      </a>
+      <a class="tile frames" data-group="Websites" href="flight-frames/index.html" target="_blank" rel="noopener">
+        <img src="assets/coastline.webp" loading="lazy" alt="">
+        <div class="tile-copy"><p class="kicker">Photo essay</p><h3>Flight Frames</h3><p>Seven frames from the briefing room to the Gulf Coast.</p></div>
+        <span class="tile-action">Open website<span class="sr-only"> in a new tab</span></span>
+      </a>
+      <a class="tile persona" data-group="Websites" href="personality-index/index.html" target="_blank" rel="noopener">
+        <img src="assets/enneagram-prism.webp" loading="lazy" alt="">
+        <div class="tile-copy"><p class="kicker">Enneagram test</p><h3>Personality Index</h3><p>Explore the motivations behind nine personality types.</p></div>
+        <span class="tile-action">Open website<span class="sr-only"> in a new tab</span></span>
+      </a>
+      <a class="tile flappy" data-group="Games" href="project.html?id=flappy">
+        <img src="assets/flappy.webp" loading="lazy" alt="">
+        <div class="tile-copy"><p class="kicker">Arcade game</p><h3>Flappy Bird</h3><p>One input, a row of pipes, and one more try.</p></div>
+        <span class="tile-action">Play game</span>
+      </a>
+      <a class="tile path" data-group="Websites" href="pathmatch/index.html" target="_blank" rel="noopener">
+        <img src="assets/career.webp" loading="lazy" alt="">
+        <div class="tile-copy"><p class="kicker">Career &amp; résumé studio</p><h3>PathMatch</h3><p>Find a role that fits, then build a résumé around it.</p></div>
+        <span class="tile-action">Open website<span class="sr-only"> in a new tab</span></span>
+      </a>
+      <a class="tile cards" data-group="Games" href="project.html?id=casino">
+        <img src="assets/cards.webp" loading="lazy" alt="">
+        <div class="tile-copy"><p class="kicker">Play-credit arcade</p><h3>Casino Club</h3><p>Play five-card draw or drop a chip through Plinko.</p></div>
+        <span class="tile-action">Play game</span>
+      </a>
+    </div>
+  </section>
+  <section class="daybook" aria-labelledby="day-title">
+    <div class="margin day-intro reveal">
+      <p class="kicker">A day in my logbook</p>
+      <h2 id="day-title">36 minutes<span>.</span></h2>
+      <p>That’s the gap between my last class and my flight block. A lot of my day fits on either side of it.</p>
+    </div>
+    <div class="day-grid margin">
+      <div class="day-view" aria-hidden="true"><img class="current" loading="lazy" src="assets/club-room.webp" alt=""><img loading="lazy" src="assets/cockpit.webp" alt=""><img loading="lazy" src="assets/radar.webp" alt=""></div>
+      <div class="day-entries">
+        <article class="day-entry"><img src="assets/club-room.webp" loading="lazy" alt="A headset and chart on a briefing table"><p class="kicker">08:00 &nbsp;/&nbsp; School</p><h3>Before the bell.</h3><p>On flying days, I try to have the weather notes and route ready before school. When class lets out at 11:24, I can put the books away, pick up my flight bag, and head for the airport.</p></article>
+        <article class="day-entry"><img src="assets/cockpit.webp" loading="lazy" alt="Flight instruments in a general aviation cockpit"><p class="kicker">12:00 &nbsp;/&nbsp; Flight training</p><h3>The left seat.</h3><p>The Piper Pilot 100i is the airplane I know from lessons. The cockpit feels a little less busy each time I fly it. A radio call that once took all my attention starts to fit into the rest of the flight.</p></article>
+        <article class="day-entry"><img src="assets/radar.webp" loading="lazy" alt="Aircraft returns on a radar display"><p class="kicker">After the flight &nbsp;/&nbsp; Development</p><h3>Back at the desk.</h3><p>My Technology and Business projects give me a place to try out ideas from the airplane. After enough time listening to the controller, I wanted to build a game where I could sit on the other side of the frequency.</p><a class="text-link" href="about.html">More about me</a></article>
+      </div>
+    </div>
+  </section>
+  <section class="frequency" aria-labelledby="freq-title">
+    <div class="freq-visual" aria-hidden="true"><img loading="lazy" src="assets/radar.webp" alt=""><div class="sweep"></div></div>
+    <div class="freq-copy margin reveal"><p class="kicker">Inside ATC: Rush Hour</p>
+      <h2 id="freq-title">The other side<br>of the radio<span>.</span></h2>
+      <p>From the cockpit, I hear one instruction at a time. On a radar screen, every aircraft is somebody’s next call. I built a thirty-minute shift around that difference.</p>
+      <a class="pill light" href="project.html?id=atc">Take the sector</a>
+    </div>
+  </section>
+  <section class="next-flight margin">
+    <div class="reveal"><p class="kicker">Work with me</p><h2>What are<br>we building<span>?</span></h2></div>
+    <div><p>A website for a class, a game mechanic you want to try, or an idea that’s still on paper. Tell me who it’s for and what the first version should do.</p><div class="close-actions"><a class="pill ink" href="inquiry.html">Start a project</a><a class="text-link" href="contact.html">Get in touch</a></div></div>
+  </section>
+</main>
+<footer class="wrap"><a class="footbrand" href="index.html"><span class="logomark" aria-hidden="true"><i></i><i></i><i></i></span>Colin</a><span>Personal portfolio · 2026</span><a href="#top" class="toplink">Back to top ↑</a></footer></body></html>
